@@ -2,6 +2,14 @@ This page explains how to build a Yadoms SD card image for the RaspberryPi micro
 
 All these scripts are linux compatible, tested under Ubuntu 17.04.
 
+# Dependancies
+
+You first need to install these packages :
+
+````
+sudo apt-get install build-essential wget git lzop u-boot-tools binfmt-support qemu qemu-user-static multistrap parted dosfstools
+````
+
 # Add Yadoms package
 
 Download the Yadoms RaspberryPi package you want to put in the image :
