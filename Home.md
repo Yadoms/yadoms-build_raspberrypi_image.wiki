@@ -1,4 +1,6 @@
-How to build an Yadoms SD card image for RaspberryPi
+How to build an Yadoms SD card image for RaspberryPi.
+
+All these scripts are linux compatible, tested under Ubuntu 17.04.
 
 # Add Yadoms package
 
@@ -24,3 +26,12 @@ sudo make
 ````
 
 Result (image file) will be in the repository root.
+
+# Check image content
+
+You can mount the generated image to show its content :
+
+````
+cd yadomsScripts
+./mountPiImage {generatedImage}.img
+````
