@@ -11,7 +11,7 @@ wget https://github.com/Yadoms/yadoms/releases/download/2.0.0-rc.2/Yadoms-2.0.0-
 Copy the Yadoms RaspberryPi package content to image builder sources
 
 ````
-mkdir plugins/yadoms/files/opt/yadoms
+mkdir -p plugins/yadoms/files/opt/yadoms
 tar xjf Yadoms-2.0.0-rc.2-RaspberryPI.tar.bz2 -C plugins/yadoms/files/opt/yadoms --strip 1
 ````
 
