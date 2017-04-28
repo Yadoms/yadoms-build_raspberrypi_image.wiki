@@ -1,4 +1,4 @@
-How to build an Yadoms SD card image for RaspberryPi.
+This page explains how to build a Yadoms SD card image for the RaspberryPi micro-computer.
 
 All these scripts are linux compatible, tested under Ubuntu 17.04.
 
