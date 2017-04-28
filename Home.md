@@ -2,13 +2,22 @@ How to build an Yadoms SD card image for RaspberryPi
 
 # Add Yadoms package
 
-Copy the yadoms RaspberryPi package content to image builder sources
+Download the Yadoms RaspberryPi package you want to put in the image :
 
 ````
-tar ... TODO
+wget https://github.com/Yadoms/yadoms/releases/download/2.0.0-rc.2/Yadoms-2.0.0-rc.2-RaspberryPI.tar.bz2
+````
+
+Copy the Yadoms RaspberryPi package content to image builder sources
+
+````
+mkdir plugins/yadoms/files/opt/yadoms
+tar xjf Yadoms-2.0.0-rc.2-RaspberryPI.tar.bz2 -C plugins/yadoms/files/opt/yadoms
 ````
 
 # Build image
+
+Root access is needed
 
 ````
 sudo make
